@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY FIRST WEB PAGE</title>
+    <style>
+        body{
+            text-align:center;
+
+
+        }
+
+        button{
+            background:rgb(34, 34, 187);
+            color:white;
+
+        }
+       
+
+    </style>
+</head>
+<body>
+    <h1>EMAIL SPAM CLASSIFIER</h1>
+    <form method="POST" action="/predict">
+        <textarea name="email_text" placeholder="EMAIL SPAM CLASSIFIER" rows="15" cols="35" >{{email_text}}</textarea>
+        <br>
+        <button type="submit">CHECK YOUR MAIL BODY .....!</button>
+        <a href='/'>RESET</a>
+    </form>
+    <h2>{{ predictions }}</h2>
+</body>
+</html>
